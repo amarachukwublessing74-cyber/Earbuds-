@@ -1,0 +1,40 @@
+body {
+   font-size: 15pt;
+  color: white;
+  background-color: silver;
+}
+h1{
+  color: white;
+  background-color: black;
+  border-radius: 2rem;    
+}
+
+.list1 {
+  height: 6rem;
+}
+
+.list2 {
+  height: 6rem;
+}
+
+.designs {
+  display: flex;
+  justify-content: space-around;
+  background-color: black;
+  border-radius: 1rem;
+}
+
+#features {
+  background-color: black;
+  border-radius: 1rem;
+}
+
+#top {
+  background-color: black;
+  border-radius: 1rem;
+}
+
+.disadvantages {
+  background-color: black;
+  border-radius: 1rem;
+}
